@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RBRM IT Solutions</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="header-left">
+      <img class="header-img" src="itsolution.jpg" alt="RBRM Logo">
+      <a class="logo" href="#hero">RBRM IT<span>Solutions</span></a>
+    </div>
+    <nav class="nav">
+      <a href="#features">Services</a>
+      <a href="#gallery">Products</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="mobile-menu-btn" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="mobile-nav">
+      <a href="#features">Services</a>
+      <a href="#gallery">Products</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="hero" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Make delightful things. Fast.</h1>
+        <p>An emerging I.T solutions provider committed to helping businesses optimize their technology infrastructure, improve security, and enhance operational efficiency through innovative digital solutions.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#gallery">Explore Products</a>
+          <a class="btn ghost" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="card mockup">
+          <div class="swatch-row">
+            <div class="swatch sw1"></div>
+            <div class="swatch sw2"></div>
+            <div class="swatch sw3"></div>
+            <div class="swatch sw4"></div>
+          </div>
+          <div class="mockup-content">
+            <h3>IT Solutions</h3>
+            <p>Technology that works</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="features">
+    <div class="container">
+      <h2 class="section-title">What we build</h2>
+      <p class="lede">Building trust through reliable IT solutions for fast deployment and exceptional user experiences.</p>
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <h2 class="section-title">Our Products</h2>
+      <p class="lede">Comprehensive IT solutions for all your technology needs</p>
+      
+      <div class="gallery-grid">
+        <!-- UPS -->
+        <div class="product-card ups-card scroll-reveal" data-reveal="brands">
+          <div class="product-image ups-bg">
+            <div class="product-icon">🔋</div>
+          </div>
+          <div class="product-content">
+            <h3 class="product-title">UPS (Uninterruptible Power Supply)</h3>
+            <p class="product-description">
+              Provide backup power and protect devices during power outages.
+            </p>
+            <div class="brand-logos">
+              <img src="apc.jpg" alt="APC">
+              <img src="eaton.png" alt="Eaton">
+              <img src="vertiv.png" alt="Vertiv">
+              <img src="kebos.jpg" alt="Kebos">
+            </div>
+          </div>
+        </div>
+
+        <!-- CCTVs -->
+        <div class="product-card laptops-card scroll-reveal" data-reveal="brands">
+          <div class="product-image laptops-bg">
+            <div class="product-icon">📹</div>
+          </div>
+          <div class="product-content">
+            <h3 class="product-title">CCTVs</h3>
+            <p class="product-description">
+              Advanced security cameras for monitoring and surveillance systems.
+            </p>
+            <div class="brand-logos">
+              <img src="tapo.png" alt="Tapo">
+              <img src="dlink.png" alt="D-Link">
+              <img src="hikvison.jpg" alt="Hikvision">
+              <img src="bosch.png" alt="Bosch">
+            </div>
+          </div>
+        </div>
+
+        <!-- Cellphones -->
+        <div class="product-card cellphones-card scroll-reveal" data-reveal="brands">
+          <div class="product-image cellphones-bg">
+            <div class="product-icon">📱</div>
+          </div>
+          <div class="product-content">
+            <h3 class="product-title">Cellphones</h3>
+            <p class="product-description">
+              Portable devices for communication, apps, and multimedia.
+            </p>
+            <div class="brand-logos">
+              <img src="samsung.jpg" alt="Samsung">
+              <img src="xiaomi.png" alt="Xiaomi">
+              <img src="lenovo.png" alt="Lenovo">
+              <img src="asus.png" alt="Asus">
+            </div>
+          </div>
+        </div>
+
+        <!-- Computers -->
+        <div class="product-card computers-card scroll-reveal" data-reveal="brands">
+          <div class="product-image computers-bg">
+            <div class="product-icon">🖥️</div>
+          </div>
+          <div class="product-content">
+            <h3 class="product-title">Computers</h3>
+            <p class="product-description">
+              Desktop systems for high performance and productivity.
+            </p>
+            <div class="brand-logos">
+              <img src="acerrr.png" alt="Acer">
+              <img src="hp.png" alt="HP">
+              <img src="dell.png" alt="Dell">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title">Say hello</h2>
+      <p class="lede">Have a project? Tell us about it – we love to help.</p>
+      
+      <!-- Form Status Messages -->
+      <div id="form-status" class="form-status"></div>
+      
+      <!-- 🔥 IMPORTANT: Replace 'YOUR_FORM_ENDPOINT' with your actual Formspree URL -->
+      <!-- Example: https://formspree.io/f/xzbqwpxy -->
+      <form class="contact-form" id="contact-form" action="https://formspree.io/f/mpwlnyke" method="POST">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="hidden" name="_subject" value="New contact from RBRM IT Solutions website">
+        <!-- Honeypot for spam protection -->
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+        <textarea name="message" placeholder="Tell us about your project or how we can help..." rows="4" required></textarea>
+        <div class="form-row">
+          <button class="btn primary" type="submit" id="submit-btn">
+            <span class="btn-text">Send message</span>
+            <span class="btn-loading" style="display: none;">Sending...</span>
+          </button>
+          <button class="btn ghost" type="reset">Reset</button>
+        </div>
+      </form>
+      
+      <!-- Alternative Contact Information -->
+      <div class="contact-info">
+        <h3>Or reach us directly:</h3>
+        <div class="contact-methods">
+          <div class="contact-method">
+            <strong>📧 Email:</strong> 
+            <a href="mailto:rbrmitsolutionsest2025@gmail.com">rbrmitsolutionsest2025@gmail.com</a>
+          </div>
+          <div class="contact-method">
+            <strong>📱 Phone:</strong> 
+            <a href="tel:+639928244212">+63 992 824 4212</a>
+          </div>
+          <div class="contact-method">
+            <strong>📍 Location:</strong> 
+            4049 4th St. Ambassador Lane, Fairlane Subd.,San Vicente, Tarlac City
+          </div>
+          <div class="contact-method">
+            <strong>🕒 Business Hours:</strong> 
+            Monday - Friday: 9:00 AM - 6:00 PM
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© <span id="year"></span> RBRM IT SOLUTIONS – Built with care.</p>
+    <div class="social">
+      <a href="https://www.tiktok.com/@rbrmitsolutionsest2025?_t=ZS-8yt5k6YieEG&_r=1" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://www.facebook.com/profile.php?id=61578625292396" target="_blank" rel="noopener">Facebook</a>
+      <a href="mailto:rbrmitsolutionsest2025@gmail.com">Gmail</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Set current year
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Mobile menu functionality
+const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+const mobileNav = document.querySelector('.mobile-nav');
+
+mobileMenuBtn.addEventListener('click', () => {
+  mobileMenuBtn.classList.toggle('active');
+  mobileNav.classList.toggle('active');
+});
+
+// Close mobile menu when clicking on links
+document.querySelectorAll('.mobile-nav a').forEach(link => {
+  link.addEventListener('click', () => {
+    mobileMenuBtn.classList.remove('active');
+    mobileNav.classList.remove('active');
+  });
+});
+
+// Enhanced Contact Form Handler
+const contactForm = document.getElementById('contact-form');
+const submitBtn = document.getElementById('submit-btn');
+const btnText = submitBtn.querySelector('.btn-text');
+const btnLoading = submitBtn.querySelector('.btn-loading');
+const formStatus = document.getElementById('form-status');
+
+function showStatus(message, type = 'info') {
+  formStatus.innerHTML = `<div class="status-message status-${type}">${message}</div>`;
+  formStatus.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  
+  // Auto-hide success/info messages after 10 seconds
+  if (type === 'success' || type === 'info') {
+    setTimeout(() => {
+      formStatus.innerHTML = '';
+    }, 10000);
+  }
+}
+
+function setButtonState(loading = false) {
+  if (loading) {
+    submitBtn.disabled = true;
+    btnText.style.display = 'none';
+    btnLoading.style.display = 'inline';
+    submitBtn.classList.add('loading');
+  } else {
+    submitBtn.disabled = false;
+    btnText.style.display = 'inline';
+    btnLoading.style.display = 'none';
+    submitBtn.classList.remove('loading');
+  }
+}
+
+contactForm.addEventListener('submit', async function(e) {
+  e.preventDefault();
+  
+  // Clear previous status
+  formStatus.innerHTML = '';
+  
+  // Get form data
+  const formData = new FormData(this);
+  const name = formData.get('name').trim();
+  const email = formData.get('email').trim();
+  const message = formData.get('message').trim();
+  
+  // Client-side validation
+  if (!name || !email || !message) {
+    showStatus('Please fill in all required fields.', 'error');
+    return;
+  }
+  
+  // Validate email format
+  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if (!emailRegex.test(email)) {
+    showStatus('Please enter a valid email address.', 'error');
+    return;
+  }
+  
+  // Validate message length
+  if (message.length < 10) {
+    showStatus('Please provide a more detailed message (at least 10 characters).', 'error');
+    return;
+  }
+  
+  setButtonState(true);
+  showStatus('Sending your message...', 'info');
+  
+  try {
+    // Submit to Formspree
+    const response = await fetch(this.action, {
+      method: 'POST',
+      body: formData,
+      headers: {
+        'Accept': 'application/json'
+      }
+    });
+    
+    if (response.ok) {
+      showStatus('🎉 Thank you! Your message has been sent successfully. We\'ll get back to you within 24 hours.', 'success');
+      this.reset();
+      
+      // Optional: Track form submission (for analytics)
+      if (typeof gtag !== 'undefined') {
+        gtag('event', 'form_submit', {
+          'form_name': 'contact_form'
+        });
+      }
+      
+    } else {
+      const data = await response.json();
+      if (data.errors) {
+        showStatus('There was an error: ' + data.errors.map(e => e.message).join(', '), 'error');
+      } else {
+        showStatus('There was an error sending your message. Please try again or contact us directly.', 'error');
+      }
+    }
+    
+  } catch (error) {
+    console.error('Form submission error:', error);
+    showStatus('Network error. Please check your connection and try again, or contact us directly via email or phone.', 'error');
+  } finally {
+    setButtonState(false);
+  }
+});
+
+// Form reset handler
+contactForm.addEventListener('reset', function() {
+  formStatus.innerHTML = '';
+});
+
+// Scroll-based brand reveal animation
+const observerOptions = {
+  root: null,
+  rootMargin: '0px 0px -100px 0px',
+  threshold: 0.3
+};
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const card = entry.target;
+      const cards = document.querySelectorAll('.product-card');
+      const index = Array.from(cards).indexOf(card);
+      
+      setTimeout(() => {
+        card.classList.add('brands-visible');
+      }, index * 200);
+      
+      observer.unobserve(card);
+    }
+  });
+}, observerOptions);
+
+document.querySelectorAll('.product-card').forEach(card => {
+  observer.observe(card);
+});
+
+// Color swatch animation
+const swatches = document.querySelectorAll('.swatch');
+let swatchIndex = 0;
+
+function animateSwatches() {
+  swatches.forEach(swatch => swatch.classList.remove('pulse'));
+  
+  if (swatches[swatchIndex]) {
+    swatches[swatchIndex].classList.add('pulse');
+  }
+  
+  swatchIndex = (swatchIndex + 1) % swatches.length;
+}
+
+// Start swatch animation
+setInterval(animateSwatches, 900);
+animateSwatches(); // Run once immediately
+
+// Smooth scrolling for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function (e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      target.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+      });
+    }
+  });
+});
+
+// Add keyboard navigation support
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') {
+    mobileMenuBtn.classList.remove('active');
+    mobileNav.classList.remove('active');
+  }
+});
+
+console.log('🚀 RBRM IT Solutions website loaded successfully!');
+</script>
+
+<!-- 📝 SETUP INSTRUCTIONS:
+1. Replace 'YOUR_FORM_ENDPOINT' above with your actual Formspree form URL
+2. Update the contact information (email, phone, address) with your real details
+3. Update social media links in the footer
+4. Upload all files to your web server
+5. Test the contact form
+-->
+
+</body>
+</html>
